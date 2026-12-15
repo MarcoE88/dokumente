@@ -1,0 +1,22 @@
+[
+  {
+    "Datum": "02.12.2026",
+    "Posten": "Bahnticket",
+    "Betrag": "39,90"
+  },
+  {
+    "Datum": "05.12.2026",
+    "Posten": "Bücher",
+    "Betrag": "24,50"
+  },
+  {
+    "Datum": "09.12.2026",
+    "Posten": "Druckerpapier",
+    "Betrag": "6,99"
+  },
+  {
+    "Datum": "12.12.2026",
+    "Posten": "Geschenk",
+    "Betrag": "45,00"
+  }
+]
